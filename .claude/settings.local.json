@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(pnpm -v)",
+      "Bash(docker -v)",
+      "Read(//Users/aidan/**)",
+      "Bash(npx --yes create-next-app@latest cyberliga-app --typescript --tailwind --app --no-src-dir --eslint --import-alias \"@/*\" --use-npm --turbopack --disable-git)",
+      "Bash(npm install *)",
+      "Bash(node --experimental-strip-types /tmp/gencheck.mts)",
+      "Bash(node --experimental-strip-types gencheck.mts)",
+      "Bash(npx --yes tsx gencheck.mts)",
+      "Read(//private/tmp/**)",
+      "Bash(curl -s -o /tmp/home.html -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(node --experimental-strip-types -e 'import\\(\"./lib/league.ts\"\\).then\\(\\({getLeague}\\)=>{const m=getLeague\\(\\).matches.find\\(x=>x.status===\"LIVE\"\\);console.log\\(m.id\\)}\\)')",
+      "Bash(curl -s -o /tmp/match.html -w '%{http_code}' http://localhost:3000/match/__TRACKED_VAR__)",
+      "Bash(curl -sL -o /tmp/match.html -w \"%{http_code}\" \"http://localhost:3000/match/m-sf-1\")",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(pkill -f \"next-server\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npm run *)"
+    ]
+  }
+}
